@@ -13,3 +13,7 @@ body {
 	grid-template-columns: repeat(4, 1fr);
 	gap: 30px;
 }
+a{
+    text-decoration: none;
+	color: inherit;
+}
