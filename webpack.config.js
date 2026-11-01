@@ -6,15 +6,21 @@ module.exports = {
 	output: {
 		path: path.resolve(__dirname, "docs"),
 		filename: "main.js",
-		publicPath: ""
+		publicPath: "/"
 	},
 	devServer: {
-		static: path.resolve(__dirname, "./docs"),
-		port: 3000,
-		open: true,
-		hot: true,
-		historyApiFallback: true
-	},
+  static: path.resolve(__dirname, "./docs"),
+  port: 3000,
+  open: true,
+  hot: true,
+  historyApiFallback: true,
+  proxy: {
+    '/products': 'http://localhost:3001',
+    '/signup': 'http://localhost:3001',
+    '/signin': 'http://localhost:3001',
+    '/users': 'http://localhost:3001',
+  }
+},
 	mode: "development",
 	module: {
 		rules: [

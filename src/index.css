@@ -5,6 +5,9 @@ body {
 .wrapper{
 	min-height: 100vh;
 }
+:root{
+	--main-color:#ffe44d
+}
 .cards-container{
 	max-width: 1000px;
 	margin: auto;

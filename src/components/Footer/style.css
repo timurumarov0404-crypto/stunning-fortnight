@@ -1,0 +1,48 @@
+.img {
+    background-image: url('https://ru.cdn.pixsafe.online/albums/B3S5C/oJvVmwGvFCbVXXTKpqs1LuNio4u7Y6uIopytddCpQPaqGMSZunHjlZr0KSDXvLJ1X3HUyDtbqqaCwtAAuJ0RgD_8ZxkL.jpg'); 
+    background-position:center ;
+    background-repeat: no-repeat ;
+    background-size:cover ;   
+    width: 200px;
+    height: 42px;
+}
+.left{
+    display: grid;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    margin-left:25px ;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #FAD94C;
+    padding: 16px calc(50% - 500px);
+}
+.links {
+    display: grid;
+    grid-template-columns: 1fr  1fr;
+    gap: 21px;
+    grid-column-gap:55px ;
+}
+.komp{
+    display: grid;
+    gap: 10px;
+}
+.min{
+    font-weight: 100;
+    opacity: 35%;
+    font-size: small;
+}
+.large{
+ font-weight: 700;
+ font-size: 25px;
+}
+.brands{
+    display: flex;
+    gap: 10px;
+    opacity: 35%;
+    font-size: 20px;
+}
